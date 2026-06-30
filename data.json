@@ -1,0 +1,44 @@
+{
+  "logs": {
+    "2026-06-29": {
+      "checked": {
+        "d4": true,
+        "d3": true,
+        "d1": true,
+        "d2": true
+      },
+      "notes": {
+        "d1": "hubbel not closing"
+      },
+      "globalNote": "",
+      "tracker": {
+        "buyers": [
+          {
+            "name": "Angela Fix",
+            "note": "Handy man?\nWater loop installation? 7/9, what time?",
+            "inspectionEnd": "2026-07-01",
+            "closeDate": "2026-07-08"
+          }
+        ],
+        "sellers": [
+          {
+            "name": "Nadeesha & Nirosha",
+            "note": "",
+            "address": "42206 W Capistrano Dr",
+            "weeklySentDate": "2026-06-29"
+          }
+        ]
+      },
+      "recaps": {
+        "yesterday": "9am isa - no show\n1pm meeting with Andrew\n\n1. finished nudges\n2. started SOPs for nudges\n3. focusing on trash leads - we need to update notes with these as to WHY\n4. cleaned up RDC leads - trash leads and QC - progress tag\n5. Waiting to hear back from Victoria\n6. chelsea working on 2 possible listings RDC leads\n\n\n",
+        "today": "1. tech training\n2. transactions for weekly review with joana wednesday\n4. status with ashley for Joanna for FUB?\n5. work on more QC - focus on 'showing homes' & why leads aren't being contacted daily\n6. start working on tuesday tech meeting calendar \n7. will start march QC if i get around to it\n8. month end/beginning videos, keep me posted!\n\n7. f/u with angela on utilities\n8. get dates for nadeesh OH\n9. f/u with chelsea",
+        "questions": "",
+        "followups": "1. PODS for end of August\n2. Competition\n3. Waiting to hear back from Victoria\n\nTuesday Tech Meetings\n- Need to get calendar going\n\nGENERAL\nAgent fire? Texting Betty? Invoice for HWA quarterly?\n\nSCORE REPORTS\n- Doug working on some reports, connect with him\n\nTRANSACTIONS\n- start SOPs\n\nISA Tracking\n\nHOUSEWHISPER\n1. Updates?\n\nCREATE SOPS\n\nTHINGS I want to research:\n- referrals: how can we increase\n- customer service side\n- customer satisfation score"
+      },
+      "dealReview": {
+        "summary": "",
+        "pending": "1. MLS super access\n2. Check list\n3. "
+      }
+    }
+  }
+}
